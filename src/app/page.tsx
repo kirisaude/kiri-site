@@ -985,7 +985,7 @@ export default function Home() {
               <div className="mt-5 flex flex-col gap-2">
                 {[
                   "Registro ativo no conselho (CRM, CRP, CFFa, COFFITO ou CRN)",
-                  "Formação na área e atuação em neurodesenvolvimento infantil",
+                  "Formação na área conferida",
                   "Verificação dos títulos e formações de cada profissional",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-2">
@@ -1106,7 +1106,7 @@ export default function Home() {
                   <div className="mt-5 flex flex-col gap-2">
                     {[
                       "Registro ativo no conselho (CRM, CRP, CFFa, COFFITO ou CRN)",
-                      "Formação na área e atuação em neurodesenvolvimento infantil",
+                      "Formação na área conferida",
                       "Verificação dos títulos e formações de cada profissional",
                     ].map((item) => (
                       <div key={item} className="flex items-start gap-2">

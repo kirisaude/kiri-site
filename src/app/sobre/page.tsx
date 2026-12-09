@@ -35,7 +35,7 @@ export default function SobrePage() {
               {[
                 "Listas desatualizadas, sem contexto sobre formação ou especialidade.",
                 "Indicações informais sem nenhuma verificação de qualificação real.",
-                "Impossibilidade de saber se o profissional realmente atua com neurodesenvolvimento infantil.",
+                "Dificuldade de saber qual é, de fato, a formação do profissional.",
               ].map((item, i) => (
                 <li key={i} className="flex gap-3 text-[15.5px] md:text-[16.5px] leading-[1.6] text-cinza-texto">
                   <span className="text-ferrugem/50 mt-[4px] flex-shrink-0 text-[9px]">●</span>

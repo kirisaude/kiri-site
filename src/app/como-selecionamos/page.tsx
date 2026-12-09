@@ -6,7 +6,7 @@ import { KiriSymbol } from "@/components/KiriSymbol";
 const ITENS = [
   {
     titulo: "Registro ativo e regular no conselho",
-    detalhe: "CRM, CRP, CFFa, COFFITO ou CRN — conforme a profissão.",
+    detalhe: "CRM, CRP, CFFa, COFFITO ou CRN, conforme a profissão.",
   },
   {
     titulo: "Formação na área conferida",
@@ -36,7 +36,7 @@ export default function ComoSelecionamosPage() {
             </h1>
           </div>
           <p className="mt-6 mb-0 font-serif text-[19px] md:text-[21px] leading-[1.55] font-normal text-carvao" style={{ textWrap: "pretty" } as React.CSSProperties}>
-            Em vez de uma lista infinita, reunimos uma rede pequena e selecionada — e somos transparentes sobre o critério. Em neurodesenvolvimento, a avaliação cuidadosa costuma ser multidisciplinar, por isso reunimos diferentes especialidades numa só rede.
+            Em vez de uma lista infinita, reunimos uma rede pequena e selecionada, e somos transparentes sobre o critério. Em neurodesenvolvimento, a avaliação cuidadosa costuma ser multidisciplinar, por isso reunimos diferentes especialidades numa só rede.
           </p>
         </div>
 
@@ -73,7 +73,7 @@ export default function ComoSelecionamosPage() {
             O que isso significa para você
           </div>
           <p className="text-[17px] md:text-[18px] leading-[1.65] text-ardosia-escura m-0" style={{ textWrap: "pretty" } as React.CSSProperties}>
-            Todo profissional aqui teve formação e registro verificados, um a um. Não classificamos quem é "melhor" — garantimos que cada um cumpre um critério real e transparente, para você escolher com segurança o profissional certo para o seu caso.
+            Todo profissional aqui teve formação e registro verificados, um a um. Não classificamos quem é "melhor": garantimos que cada um cumpre um critério real e transparente, para você escolher com segurança o profissional certo para o seu caso.
           </p>
         </div>
 
@@ -86,10 +86,10 @@ export default function ComoSelecionamosPage() {
           </svg>
           <div className="flex flex-col gap-2.5">
             <p className="text-[13.5px] leading-[1.6] text-muted m-0">
-              Verificamos a qualificação e o registro de cada profissional, periodicamente. A data da última checagem está indicada em cada perfil (Mês/Ano). A Kiri não monitora alterações em tempo real — recomendamos consultar o conselho de classe competente para confirmar a situação atual do profissional antes de iniciar qualquer atendimento.
+              Verificamos a qualificação e o registro de cada profissional, periodicamente. A data da última checagem está indicada em cada perfil (Mês/Ano). A Kiri não monitora alterações em tempo real. Recomendamos consultar o conselho de classe competente para confirmar a situação atual do profissional antes de iniciar qualquer atendimento.
             </p>
             <p className="text-[13.5px] leading-[1.6] text-muted m-0">
-              A escolha de com quem seguir e a condução do cuidado continuam sendo decisão da família, em conjunto com o profissional. A responsabilidade técnica pelo atendimento — diagnóstico, conduta e acompanhamento — é integralmente do profissional de saúde escolhido.
+              A escolha de com quem seguir e a condução do cuidado continuam sendo decisão da família, em conjunto com o profissional. A responsabilidade técnica pelo atendimento (diagnóstico, conduta e acompanhamento) é integralmente do profissional de saúde escolhido.
             </p>
           </div>
         </div>
