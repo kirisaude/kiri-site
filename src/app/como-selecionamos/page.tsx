@@ -10,7 +10,7 @@ const ITENS = [
   },
   {
     titulo: "Formação na área conferida",
-    detalhe: "Título ou RQE quando aplicável, e atuação em neurodesenvolvimento infantil.",
+    detalhe: "Título ou RQE, quando aplicável.",
   },
   {
     titulo: "Verificação dos títulos e formações de cada profissional",
