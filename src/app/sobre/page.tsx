@@ -67,7 +67,64 @@ export default function SobrePage() {
           </p>
         </div>
 
-        <Footer className="mx-[26px] mt-8" />
+        {/* Quem idealizou a Kiri */}
+        <section className="mx-[26px] mt-14 pt-10 border-t border-linha">
+          <p className="text-[12.5px] font-semibold uppercase tracking-[0.12em] text-ferrugem m-0">
+            Quem idealizou a Kiri
+          </p>
+
+          <div className="mt-6 flex flex-col md:flex-row gap-7 md:gap-9 items-start">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/fotos/iohana-marques.jpg"
+              alt="Iohana Marques, idealizadora da Kiri"
+              width={800}
+              height={1200}
+              loading="lazy"
+              className="w-[180px] md:w-[220px] aspect-[4/5] object-cover object-top rounded-[10px] flex-shrink-0"
+            />
+
+            <div className="flex flex-col gap-4">
+              <div>
+                <h2 className="font-serif text-[30px] md:text-[34px] font-medium leading-[1.15] tracking-[-0.01em] text-carvao m-0">
+                  Iohana Marques
+                </h2>
+                <p className="text-[14.5px] leading-[1.5] text-cinza-texto2 mt-1.5 m-0">
+                  Médica (CRM-SP 255.630), residente de Psiquiatria na Escola Paulista de Medicina (UNIFESP)
+                </p>
+              </div>
+
+              <p className="text-[16px] md:text-[17px] leading-[1.75] text-cinza-texto m-0">
+                Antes da medicina, Iohana se formou em Engenharia Civil pela Escola Politécnica da USP. Depois vieram a formação em Yoga, um MBA em Gestão e Inovação em Saúde (PUC-RS), a graduação em Medicina pela Escola Bahiana de Medicina e Saúde Pública e a residência em Psiquiatria.
+              </p>
+
+              <p className="text-[16px] md:text-[17px] leading-[1.75] text-cinza-texto m-0">
+                A Kiri nasceu do encontro desses dois olhares: o clínico, de quem recebe no consultório famílias cansadas de procurar, e o de engenharia, de quem enxerga esse caminho como um sistema que pode ser desenhado melhor.
+              </p>
+
+              <div className="flex flex-wrap gap-x-5 gap-y-2 pt-1">
+                {[
+                  { href: "https://draiohanamarques.com.br", label: "Site" },
+                  { href: "https://www.instagram.com/draiohana.psiquiatria", label: "Instagram" },
+                  { href: "https://www.linkedin.com/in/iohanamarques", label: "LinkedIn" },
+                  { href: "https://busca-cv-lattes.cnpq.br/curriculo/2303845307433100", label: "Currículo Lattes" },
+                ].map(({ href, label }) => (
+                  <a
+                    key={href}
+                    href={href}
+                    target="_blank"
+                    rel="noopener"
+                    className="text-[15px] font-medium text-ardosia underline underline-offset-[3px] decoration-ardosia/30 hover:decoration-ardosia"
+                  >
+                    {label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <Footer className="mx-[26px] mt-12" />
       </div>
     </div>
   );
