@@ -99,7 +99,7 @@ export default function SobrePage() {
               </p>
 
               <p className="text-[16px] md:text-[17px] leading-[1.75] text-cinza-texto m-0">
-                Da engenharia, Iohana trouxe o hábito de tratar um problema como um sistema a ser redesenhado. Da clínica, a certeza de que saber a formação de quem vai cuidar da criança, e se essa pessoa de fato atua com neurodesenvolvimento infantil, muda o cuidado que a família recebe. A Kiri é o encontro das duas coisas.
+                Da engenharia, Iohana trouxe o raciocínio de tratar um problema como um sistema a ser redesenhado. Da clínica, a certeza de que saber a formação de quem vai cuidar da criança, e se essa pessoa de fato atua com neurodesenvolvimento infantil, muda o cuidado que a família recebe. A Kiri é o encontro das duas coisas.
               </p>
 
               <div className="flex flex-wrap gap-x-5 gap-y-2 pt-1">
