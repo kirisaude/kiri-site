@@ -78,10 +78,10 @@ export default function SobrePage() {
             <img
               src="/fotos/iohana-marques.jpg"
               alt="Iohana Marques, idealizadora da Kiri"
-              width={800}
-              height={1200}
+              width={900}
+              height={900}
               loading="lazy"
-              className="w-[180px] md:w-[220px] aspect-[4/5] object-cover object-top rounded-[10px] flex-shrink-0"
+              className="w-[180px] md:w-[220px] aspect-[4/5] object-cover object-center rounded-[10px] flex-shrink-0"
             />
 
             <div className="flex flex-col gap-4">
@@ -99,7 +99,7 @@ export default function SobrePage() {
               </p>
 
               <p className="text-[16px] md:text-[17px] leading-[1.75] text-cinza-texto m-0">
-                A Kiri nasceu do encontro desses dois olhares: o clínico, de quem recebe no consultório famílias cansadas de procurar, e o de engenharia, de quem enxerga esse caminho como um sistema que pode ser desenhado melhor.
+                Da engenharia, Iohana trouxe o hábito de tratar um problema como um sistema a ser redesenhado. Da clínica, a certeza de que cada mês que uma família passa procurando é um mês a menos de cuidado. A Kiri é o encontro das duas coisas.
               </p>
 
               <div className="flex flex-wrap gap-x-5 gap-y-2 pt-1">
