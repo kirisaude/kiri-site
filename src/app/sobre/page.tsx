@@ -35,7 +35,7 @@ export default function SobrePage() {
               {[
                 "Listas desatualizadas, sem contexto sobre formação ou especialidade.",
                 "Indicações informais sem nenhuma verificação de qualificação real.",
-                "Impossibilidade de saber se o profissional realmente atua com neurodesenvolvimento infantil.",
+                "Dificuldade de saber qual é, de fato, a formação do profissional.",
               ].map((item, i) => (
                 <li key={i} className="flex gap-3 text-[15.5px] md:text-[16.5px] leading-[1.6] text-cinza-texto">
                   <span className="text-ferrugem/50 mt-[4px] flex-shrink-0 text-[9px]">●</span>
@@ -51,7 +51,7 @@ export default function SobrePage() {
           </p>
 
           <p className="text-[16px] md:text-[17px] leading-[1.75] text-cinza-texto m-0">
-            Não somos uma lista de nomes. Somos uma rede criteriosamente reunida: cada profissional é verificado quanto à formação e à atuação real na área. O objetivo é que a família chegue até o cuidador certo sem ter que percorrer um labirinto para isso.
+            Não somos uma lista de nomes. Somos uma rede criteriosamente reunida: cada profissional tem sua formação e seu registro no conselho verificados. O objetivo é que a família chegue até o cuidador certo sem ter que percorrer um labirinto para isso.
           </p>
 
           <p className="text-[16px] md:text-[17px] leading-[1.75] text-cinza-texto m-0">
@@ -67,7 +67,64 @@ export default function SobrePage() {
           </p>
         </div>
 
-        <Footer className="mx-[26px] mt-8" />
+        {/* Quem idealizou a Kiri */}
+        <section className="mx-[26px] mt-14 pt-10 border-t border-linha">
+          <p className="text-[12.5px] font-semibold uppercase tracking-[0.12em] text-ferrugem m-0">
+            Quem idealizou a Kiri
+          </p>
+
+          <div className="mt-6 flex flex-col md:flex-row gap-7 md:gap-9 items-start">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/fotos/iohana-marques.jpg"
+              alt="Iohana Marques, idealizadora da Kiri"
+              width={900}
+              height={900}
+              loading="lazy"
+              className="w-[180px] md:w-[220px] aspect-[4/5] object-cover object-center rounded-[10px] flex-shrink-0"
+            />
+
+            <div className="flex flex-col gap-4">
+              <div>
+                <h2 className="font-serif text-[30px] md:text-[34px] font-medium leading-[1.15] tracking-[-0.01em] text-carvao m-0">
+                  Iohana Marques
+                </h2>
+                <p className="text-[14.5px] leading-[1.5] text-cinza-texto2 mt-1.5 m-0">
+                  Médica (CRM-SP 255.630), residente de Psiquiatria na Escola Paulista de Medicina (UNIFESP)
+                </p>
+              </div>
+
+              <p className="text-[16px] md:text-[17px] leading-[1.75] text-cinza-texto m-0">
+                Antes da medicina, Iohana se formou em Engenharia Civil pela Escola Politécnica da USP. Depois vieram a formação em Yoga, um MBA em Gestão e Inovação em Saúde (PUC-RS), a graduação em Medicina pela Escola Bahiana de Medicina e Saúde Pública e a residência em Psiquiatria.
+              </p>
+
+              <p className="text-[16px] md:text-[17px] leading-[1.75] text-cinza-texto m-0">
+                Da engenharia, Iohana trouxe o raciocínio de tratar um problema como um sistema a ser redesenhado. Da clínica, a certeza de que conhecer a formação de quem vai atender a criança faz diferença no cuidado que a família recebe. A Kiri é o encontro das duas coisas.
+              </p>
+
+              <div className="flex flex-wrap gap-x-5 gap-y-2 pt-1">
+                {[
+                  { href: "https://draiohanamarques.com.br", label: "Site" },
+                  { href: "https://www.instagram.com/draiohana.psiquiatria", label: "Instagram" },
+                  { href: "https://www.linkedin.com/in/iohanamarques", label: "LinkedIn" },
+                  { href: "https://busca-cv-lattes.cnpq.br/curriculo/2303845307433100", label: "Currículo Lattes" },
+                ].map(({ href, label }) => (
+                  <a
+                    key={href}
+                    href={href}
+                    target="_blank"
+                    rel="noopener"
+                    className="text-[15px] font-medium text-ardosia underline underline-offset-[3px] decoration-ardosia/30 hover:decoration-ardosia"
+                  >
+                    {label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <Footer className="mx-[26px] mt-12" />
       </div>
     </div>
   );

@@ -21,7 +21,7 @@ const FAQ_ITEMS = [
   },
   {
     pergunta: "Quais profissões são aceitas?",
-    resposta: "Psicólogos, fonoaudiólogos, terapeutas ocupacionais, neuropediatras, psiquiatras da infância e adolescência, neurologistas, neuropsicólogos, fisioterapeutas, nutricionistas e psicopedagogos — com atuação em neurodesenvolvimento infantil.",
+    resposta: "Psicólogos, fonoaudiólogos, terapeutas ocupacionais, neuropediatras, psiquiatras da infância e adolescência, neurologistas, neuropsicólogos, fisioterapeutas, nutricionistas e psicopedagogos, com atuação em neurodesenvolvimento infantil.",
   },
   {
     pergunta: "Quanto tempo leva para meu perfil ir ao ar?",
