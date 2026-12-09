@@ -51,7 +51,7 @@ export default function SobrePage() {
           </p>
 
           <p className="text-[16px] md:text-[17px] leading-[1.75] text-cinza-texto m-0">
-            Não somos uma lista de nomes. Somos uma rede criteriosamente reunida: cada profissional é verificado quanto à formação e à atuação real na área. O objetivo é que a família chegue até o cuidador certo sem ter que percorrer um labirinto para isso.
+            Não somos uma lista de nomes. Somos uma rede criteriosamente reunida: cada profissional tem sua formação e seu registro no conselho verificados. O objetivo é que a família chegue até o cuidador certo sem ter que percorrer um labirinto para isso.
           </p>
 
           <p className="text-[16px] md:text-[17px] leading-[1.75] text-cinza-texto m-0">
